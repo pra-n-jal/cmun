@@ -23,8 +23,11 @@ export default function Home() {
           <a className="u" href="#sponsors">Sponsors</a>
         </span>
         <a className="mk" href="#top" aria-label="Convival 26'">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={`${BP}/logo.png`} alt="Convival 26'" width="30" height="30" />
+          <span className="mk-i">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={`${BP}/logo.png`} alt="Convival 26'" width="44" height="36" />
+          </span>
+          <span className="mk-t">Convival 26&apos;</span>
         </a>
         <span className="navr">
           <a className="u nav-hide" href="#schedule">Schedule</a>
