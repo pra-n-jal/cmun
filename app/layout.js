@@ -2,9 +2,9 @@ import "./globals.css";
 import { BP } from "@/lib/basePath";
 
 export const metadata = {
-  title: "Convival 26' · New Delhi",
+  title: "Convival '27 · New Delhi",
   description:
-    "Convival 26': a two-day in-person diplomatic and parliamentary conclave in New Delhi (Venue TBA). 8 chambers, 500 seats, bilingual EN/HI parliament, T-15 mock clinics, and an audited 80/20 rubric.",
+    "Convival '27: a two-day in-person diplomatic and parliamentary conclave in New Delhi (Venue TBA). 8 chambers, 500 seats, bilingual EN/HI parliament, T-15 mock clinics, and an audited 80/20 rubric.",
   icons: { icon: `${BP}/logo.png` },
 };
 

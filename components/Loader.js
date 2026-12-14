@@ -22,13 +22,13 @@ export default function Loader() {
   return (
     <div className="ld" aria-hidden="true">
       <div className="lt">
-        <span>Convival 26&apos;</span>
-        <span>Loading · 2026</span>
+        <span>Convival &apos;27</span>
+        <span>Loading · 2027</span>
       </div>
       <div className="ld-brand">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`${BP}/logo.png`} alt="Convival 26' logo" />
-        <span>Convival 26&apos;</span>
+        <img src={`${BP}/logo.png`} alt="Convival '27 logo" />
+        <span>Convival &apos;27</span>
       </div>
       <b ref={num}>0</b>
       <i className="lb" />

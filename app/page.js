@@ -22,12 +22,12 @@ export default function Home() {
           <a className="u nav-hide" href="#scoring">Scoring</a>
           <a className="u" href="#sponsors">Sponsors</a>
         </span>
-        <a className="mk" href="#top" aria-label="Convival 26'">
+        <a className="mk" href="#top" aria-label="Convival '27">
           <span className="mk-i">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`${BP}/logo.png`} alt="Convival 26'" width="44" height="36" />
+            <img src={`${BP}/logo.png`} alt="Convival '27" width="44" height="36" />
           </span>
-          <span className="mk-t">Convival 26&apos;</span>
+          <span className="mk-t">Convival &apos;27</span>
         </a>
         <span className="navr">
           <a className="u nav-hide" href="#schedule">Schedule</a>
@@ -37,7 +37,7 @@ export default function Home() {
       </nav>
       <main id="top">
         <header className="ps">
-          <p className="pre">Convival 26&apos; · New Delhi</p>
+          <p className="pre">Convival &apos;27 · New Delhi</p>
           <div className="stage">
             <svg className="map" viewBox={`0 0 ${MAP_W} ${MAP_H}`} preserveAspectRatio="xMidYMid meet" aria-hidden="true">
               <path fillRule="evenodd" d={MAP_PATH} />
@@ -49,7 +49,7 @@ export default function Home() {
             <p className="stk">8 chambers<br />500 seats<br />2 days</p>
           </div>
           <div className="bot">
-            <h1>Convival 26&apos;</h1>
+            <h1>Convival &apos;27</h1>
             <p>
               A two-day in-person diplomatic and parliamentary conclave in New Delhi. Six UN organs, two bilingual (EN/HI) Indian chambers, an audited 80/20 rubric, and T−15 mock clinics—built so research beats rhetoric.
             </p>
@@ -166,7 +166,7 @@ export default function Home() {
           </svg>
           <span className="tag"><b>[05]</b> // Venue &amp; Official Prep Pack</span>
           <div className="dt">
-            <span className="g">2026</span>
+            <span className="g">2027</span>
             <span className="g">NEW DELHI</span>
             <span className="n u">Venue &amp; Exact Calendar Dates: To Be Announced (TBA) · 300–500 Projected Delegates</span>
           </div>
@@ -218,7 +218,7 @@ export default function Home() {
         <section className="cta red" id="join">
           <h2>Claim <span className="bk">Y</span>our Seat</h2>
           <div className="cta-actions">
-            <a className="calink" href="mailto:Info.convival@gmail.com?subject=Convival%2026'%20%E2%80%94%20Delegate%20%2F%20Delegation%20Inquiry">
+            <a className="calink" href="mailto:Info.convival@gmail.com?subject=Convival%20'27%20%E2%80%94%20Delegate%20%2F%20Delegation%20Inquiry">
               Pre-Register / Delegation Inquiry
             </a>
             <a className="pill" href={`${BP}/docs/Convival_MUN_2026_Conclave_Brochure.pdf`} target="_blank" rel="noopener noreferrer">
@@ -232,7 +232,7 @@ export default function Home() {
         </section>
       </main>
       <footer>
-        <span>Convival 26&apos; · New Delhi (Venue TBA)</span>
+        <span>Convival &apos;27 · New Delhi (Venue TBA)</span>
         <span>Secretariat: Secretary-General · Director-General · USG Academics · Delegate Affairs · Finance · Hospitality, Media &amp; Tech</span>
       </footer>
     </>
