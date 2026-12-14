@@ -17,15 +17,19 @@ export default function Home() {
       <ScrollFX />
       <Loader />
       <nav>
-        <a className="u" href="#chambers">Chambers</a>
-        <a className="u" href="#scoring">Scoring</a>
+        <span className="navl">
+          <a className="u" href="#chambers">Chambers</a>
+          <a className="u nav-hide" href="#scoring">Scoring</a>
+          <a className="u" href="#sponsors">Sponsors</a>
+        </span>
         <a className="mk" href="#top" aria-label="Convival 26'">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={`${BP}/logo.png`} alt="Convival 26'" width="30" height="30" />
         </a>
         <span className="navr">
-          <a className="u" href="#schedule">Schedule</a>
+          <a className="u nav-hide" href="#schedule">Schedule</a>
           <a className="u" href="#dates">Docs</a>
+          <a className="u" href="#contact">Contact</a>
         </span>
       </nav>
       <main id="top">
