@@ -52,7 +52,7 @@ export default function Home() {
           <div className="badge" aria-hidden="true">
             <svg viewBox="0 0 200 200">
               <defs><path id="bc" d="M100 100m-80 0a80 80 0 1 1 160 0a80 80 0 1 1-160 0" /></defs>
-              <text><textPath href="#bc">Eight chambers • 500 seats • New Delhi • </textPath></text>
+              <text><textPath href="#bc">8 chambers • 500 seats • New Delhi • </textPath></text>
             </svg>
             <b>C</b>
           </div>
