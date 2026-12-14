@@ -1,4 +1,5 @@
 import { C } from "@/lib/data";
+import { BP } from "@/lib/basePath";
 
 function ChamberGroup({ label, items, offset }) {
   return (
@@ -34,7 +35,7 @@ function ChamberGroup({ label, items, offset }) {
                 <p>{c[6]}</p>
                 <h4 style={{ marginTop: 18 }}>Procedural Thresholds</h4>
                 <p className="q">{c[7]}</p>
-                <a className="pill gdl" href={c[8]} target="_blank" rel="noopener noreferrer">
+                <a className="pill gdl" href={`${BP}${c[8]}`} target="_blank" rel="noopener noreferrer">
                   Download {c[0]} Background Guide (3 pp. PDF)
                 </a>
               </div>

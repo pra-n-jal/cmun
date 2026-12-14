@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef } from "react";
+import { BP } from "@/lib/basePath";
 
 // The slide-out is pure CSS (.ld animation). This only drives the counter.
 export default function Loader() {
@@ -26,7 +27,7 @@ export default function Loader() {
       </div>
       <div className="ld-brand">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/logo.png" alt="Convival 26' logo" />
+        <img src={`${BP}/logo.png`} alt="Convival 26' logo" />
         <span>Convival 26&apos;</span>
       </div>
       <b ref={num}>0</b>

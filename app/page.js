@@ -6,6 +6,7 @@ import Days from "@/components/Days";
 import Band from "@/components/Band";
 import { MAP_W, MAP_H, MAP_PATH } from "@/lib/mapPath";
 import { USPS, PP_RUBRIC, DOCS } from "@/lib/data";
+import { BP } from "@/lib/basePath";
 
 const T1 = "United Nations General Assembly · Security Council · Human Rights Council · WHO · UNEP · UN Women · ";
 const T2 = "Lok Sabha · All India Political Parties Meet · Bilingual EN / HI · T−15 Mock Clinics · 80/20 Rubric · ";
@@ -20,7 +21,7 @@ export default function Home() {
         <a className="u" href="#scoring">Scoring</a>
         <a className="mk" href="#top" aria-label="Convival 26'">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/logo.png" alt="Convival 26'" width="30" height="30" />
+          <img src={`${BP}/logo.png`} alt="Convival 26'" width="30" height="30" />
         </a>
         <span className="navr">
           <a className="u" href="#schedule">Schedule</a>
@@ -35,7 +36,7 @@ export default function Home() {
               <path fillRule="evenodd" d={MAP_PATH} />
             </svg>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img className="gv" src="/gavel.jpg" alt="A hand raising a gavel" width="560" height="720" />
+            <img className="gv" src={`${BP}/gavel.jpg`} alt="A hand raising a gavel" width="560" height="720" />
             <a className="rb r1" href="#chambers"><span>{T1.repeat(3)}</span></a>
             <a className="rb r2" href="#chambers"><span>{T2.repeat(4)}</span></a>
             <p className="stk">8 chambers<br />500 seats<br />2 days</p>
@@ -67,7 +68,7 @@ export default function Home() {
 
         <Band text="80% substance · 20% oratory · T−15 mock clinics · Bilingual EN / HI · " />
         <section id="about" className="paper">
-          <img className="gv2" src="/gavel.jpg" alt="" aria-hidden="true" />
+          <img className="gv2" src={`${BP}/gavel.jpg`} alt="" aria-hidden="true" />
           <span className="tag"><b>[01]</b> // Why Convival</span>
           <div className="wwd">
             <span className="lab">Built for intellectual parity</span>
@@ -164,7 +165,7 @@ export default function Home() {
           </div>
           <div className="docs">
             {DOCS.map((d) => (
-              <a key={d[0]} className="doc-card" href={d[3]} target="_blank" rel="noopener noreferrer">
+              <a key={d[0]} className="doc-card" href={`${BP}${d[3]}`} target="_blank" rel="noopener noreferrer">
                 <span className="u">{d[1]}</span>
                 <h3>{d[0]}</h3>
                 <p>{d[2]}</p>
@@ -190,7 +191,7 @@ export default function Home() {
             <a className="calink" href="mailto:academics.convivalmun@gmail.com?subject=Convival%2026'%20%E2%80%94%20Delegate%20%2F%20Delegation%20Inquiry">
               Pre-Register / Delegation Inquiry
             </a>
-            <a className="pill" href="/docs/Convival_MUN_2026_Conclave_Brochure.pdf" target="_blank" rel="noopener noreferrer">
+            <a className="pill" href={`${BP}/docs/Convival_MUN_2026_Conclave_Brochure.pdf`} target="_blank" rel="noopener noreferrer">
               Download Brochure (PDF)
             </a>
           </div>
