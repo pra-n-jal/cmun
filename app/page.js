@@ -185,10 +185,33 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="sponsors">
+          <span className="tag"><b>[07]</b> // Sponsors &amp; Partners</span>
+          <div className="sp-grid" aria-label="Sponsors to be announced">
+            <div aria-hidden="true" />
+            <div aria-hidden="true" />
+            <div aria-hidden="true" />
+            <div aria-hidden="true" />
+          </div>
+        </section>
+
+        <section id="contact" className="paper">
+          <span className="tag"><b>[08]</b> // Contact</span>
+          <div className="ct">
+            <span className="lab">General, Delegation &amp; Partnership Inquiries</span>
+            <a className="ct-mail rl" href="mailto:Info.convival@gmail.com">
+              Info.convival@gmail.com
+            </a>
+            <p className="ct-note">
+              For institutional delegations, school &amp; college outreach, sponsorships, and position paper queries.
+            </p>
+          </div>
+        </section>
+
         <section className="cta red" id="join">
           <h2>Claim <span className="bk">Y</span>our Seat</h2>
           <div className="cta-actions">
-            <a className="calink" href="mailto:academics.convivalmun@gmail.com?subject=Convival%2026'%20%E2%80%94%20Delegate%20%2F%20Delegation%20Inquiry">
+            <a className="calink" href="mailto:Info.convival@gmail.com?subject=Convival%2026'%20%E2%80%94%20Delegate%20%2F%20Delegation%20Inquiry">
               Pre-Register / Delegation Inquiry
             </a>
             <a className="pill" href={`${BP}/docs/Convival_MUN_2026_Conclave_Brochure.pdf`} target="_blank" rel="noopener noreferrer">
@@ -197,7 +220,7 @@ export default function Home() {
           </div>
           <p>
             Registration opens 45 days before the conference · School &amp; Collegiate Delegations welcome<br />
-            Academic &amp; Position Paper Desk: academics.convivalmun@gmail.com (to be confirmed)
+            Direct Desk: Info.convival@gmail.com
           </p>
         </section>
       </main>
